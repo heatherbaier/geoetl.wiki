@@ -9,7 +9,7 @@ cd geoetl
 git fetch
 ```
 3) Create a new working branch:
-```git checkout -n <new_branch_name>``` <br>
+```git checkout -b <new_branch_name>``` <br>
 It should print something like: ```Switched to a new branch 'tmp'```
 4) Confirm you are on the new branch by running ```git branch```. You should see something like: 
 ```  
